@@ -9,7 +9,7 @@
 <link rel="icon" href="icons/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0"></script>
 <style>
 :root{--bg:#06111d;--panel:#0c1825;--panel2:#101b28;--card:#fff;--text:#0f172a;--muted:#64748b;--line:#d9e2ec;--blue:#0875f5;--blue2:#055fc9;--green:#2eba4f;--green2:#159138;--red:#ff3030;--red2:#d71919;--purple:#6d4aff;--yellow:#f59e0b;--shadow:0 22px 50px rgba(0,0,0,.30)}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Arial,sans-serif;background:radial-gradient(circle at top left,rgba(8,117,209,.35),transparent 32%),linear-gradient(135deg,#06111d 0%,#11171f 48%,#17191d 100%);color:var(--text)}
@@ -227,19 +227,19 @@ button.btn-sm.del{background:#B43D38!important;color:#FFFFFF!important;border:0!
 #tabelaItens tbody td:first-child,#tabelaItensCompleta tbody td:first-child{color:#254D69!important;font-weight:700!important}
 .brand .jl-brand-mark{background:#0875F5;border-radius:15px;width:52px;height:52px;display:grid;place-items:center;font-size:29px;flex:0 0 auto}
 @media(max-width:620px){.brand .jl-brand-mark{width:44px;height:44px}}
-</style></head>
+</style><style id="integracao-auth-css">.emb-login{max-width:460px;width:calc(100% - 32px);border:0;border-radius:18px;padding:22px;color:#254D69;background:white;box-shadow:0 12px 45px #0005}.emb-login::backdrop{background:#254D69}.emb-login h2{margin:0 0 12px}.emb-login label,.emb-login input{display:block;width:100%;margin:8px 0}.emb-login input{border:1px solid #bccbd8;border-radius:10px;padding:12px;background:#fff;color:#254D69;box-sizing:border-box}.emb-login button,.emb-authbar button{background:#FFD043;color:#254D69;border:0;border-radius:12px;padding:10px 14px;font-weight:bold;cursor:pointer}.emb-authbar{background:#EDF7FC;padding:10px;border-radius:12px;color:#254D69;margin:8px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.emb-login p{font-size:14px;color:#254D69}.emb-login [role=status]{color:#B43D38;font-weight:700}.emb-authbar[hidden]{display:none!important}#cancelarPedidoEdit[hidden],.emb-authbar[hidden]{display:none!important}</style><style id="master-style">[data-master-only][hidden],#masterCancelar[hidden],#masterSenhaWrap[hidden]{display:none!important}.master-panel{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));color:#254D69}.master-card{padding:16px!important}.master-panel h2,.master-panel h3{color:#254D69;margin:8px 0 12px}.master-panel p,.master-panel label{font-size:15px;color:#254D69}.master-panel label{display:block;margin:12px 0 6px;font-weight:700}.master-panel input{width:100%;box-sizing:border-box;border:1px solid #b5c9d6;background:#fff;color:#254D69;border-radius:10px;padding:12px;font-size:16px}.master-panel input[readonly]{background:#e9eff3}.master-notice{padding:12px;border-radius:12px;background:#e6f6fb;font-size:14px;margin-bottom:15px}.master-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}.master-panel button{border:0!important;border-radius:12px!important;font:700 14px system-ui!important;padding:10px 13px!important;width:auto!important;min-height:40px!important;box-shadow:none!important}.master-primary,.master-secondary{background:#FFD043!important;color:#254D69!important}.master-danger{background:#B43D38!important;color:white!important}.master-row{border:1px solid #d5e1e9;border-radius:12px;background:#fff;padding:12px;margin:10px 0}.master-row-top{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.master-pill{font-size:12px;font-weight:bold;background:#E4F3F8;color:#254D69;padding:5px 8px;border-radius:8px}.master-login{margin:4px 0;color:#254D69}.master-row small{color:#526C7B}.erro{color:#B43D38!important;font-weight:700}.master-panel button:disabled{opacity:.5}@media(max-width:720px){html.master-visible .mobile-bottom-nav{grid-template-columns:repeat(3,1fr)!important}html.master-visible .main{padding-bottom:135px!important}.master-panel{grid-template-columns:1fr}.master-panel button{min-height:44px!important}}</style><style id="password-eye-style">.password-eye-wrap{display:flex!important;align-items:center;gap:8px;width:100%;min-width:0}.password-eye-wrap input{flex:1;min-width:0;width:auto!important}.password-eye-wrap .password-eye{flex:0 0 48px;width:48px!important;min-width:48px;min-height:44px;padding:8px!important;border:1px solid #bccbd8!important;background:#FFD043!important;color:#254D69!important;border-radius:10px!important;font-size:20px!important;box-shadow:none!important}.password-eye[aria-pressed=true]{background:#5CDCF2!important}.emb-master-shortcut{background:#5CDCF2!important;color:#254D69!important;border-radius:12px;padding:10px 14px;font-weight:800}[data-master-only][hidden]{display:none!important}.emb-real-shortcut{background:#FFD043;color:#254D69;border:0;border-radius:12px;font-weight:800;padding:10px 14px;margin:6px 0}.emb-real-shortcut[hidden]{display:none!important}</style></head>
 <body>
-<div id="splash" class="splash"><div class="splash-card"><img src="icons/icon-512.png" alt="Logo"><h1>Controle de Embalagens</h1><p class="splash-version">Versão 2026.10.25.5</p><p class="splash-author">Criado por Marina Martins Costa</p><p>Carregando sistema</p><div class="loader"></div></div></div>
+<dialog id="embLogin" class="emb-login"><h2>Acesso individual</h2><p>Use seu nome de usuário e a senha cadastrados. A sessão será lembrada neste aparelho.</p><form id="embLoginForm"><label for="embEmail">Usuário</label><input id="embEmail" autocomplete="username" type="text" autocapitalize="none" spellcheck="false" placeholder="Nome de usuário" required><label for="embPassword">Senha</label><span class="password-eye-wrap"><input id="embPassword" type="password" autocomplete="current-password" required><button type="button" class="password-eye" data-reveal-password="embPassword" aria-label="Mostrar senha" aria-pressed="false" title="Mostrar senha">👁</button></span><button type="submit" id="embEntrar">Entrar</button><p id="embLoginMessage" role="status"></p></form><p>Solicite seu acesso à responsável pelo sistema. Não compartilhe a senha.</p></dialog><div id="splash" class="splash"><div class="splash-card"><img src="icons/icon-512.png" alt="Logo"><h1>Controle de Embalagens</h1><p class="splash-version">Versão 2026.10.25.8</p><p class="splash-author">Criado por Marina Martins Costa</p><p>Carregando sistema</p><div class="loader"></div></div></div>
 <div id="installBanner" class="install-banner"><img src="icons/icon-192.png" alt=""><span>Instalar app</span><button id="installClose">×</button></div>
 <div class="app">
   <aside class="sidebar">
-    <div class="brand"><span class="jl-brand-mark" role="img" aria-label="Embalagens">📦</span><div><h1>Embalagens</h1><p class="brand-version">Versão 2026.10.25.5</p><p class="brand-author">Criado por Marina Martins Costa</p></div></div>
+    <div class="brand"><span class="jl-brand-mark" role="img" aria-label="Embalagens">📦</span><div><h1>Embalagens</h1><p class="brand-version">Versão 2026.10.25.8</p><p class="brand-author">Criado por Marina Martins Costa</p></div></div>
     <nav class="nav">
       <button class="active" data-page="dashboard">🏠 Dashboard</button>
       <button data-page="pedido">📝 Novo pedido</button>
       <button data-page="itens">📋 Itens</button>
       <button data-page="gerenciar">📦 Gerenciar</button>
-      <button data-page="config">⚙️ Configurações</button>
+      <button data-page="operadores" data-master-only hidden>👥 Operadores</button><button data-page="config">⚙️ Configurações</button>
     </nav>
     <div class="side-card">
       <div class="sync"><span id="syncDot" class="dot"></span><span id="syncText">Verificando...</span></div>
@@ -250,15 +250,15 @@ button.btn-sm.del{background:#B43D38!important;color:#FFFFFF!important;border:0!
   </aside>
   <main class="content">
     <div class="topbar"><div><h2 id="pageTitle">Dashboard</h2><p id="pageSub">Visão geral do controle de embalagens</p></div><div class="pill">📅 <span id="today"></span></div></div>
-    <section id="dashboard" class="page active">
+    <div class="emb-authbar" id="embAuthBar" hidden><span id="embOperador"></span><button type="button" class="emb-master-shortcut" id="embMasterAtalho" data-master-only hidden>👥 Operadores (Master)</button><button type="button" id="embSair">Sair</button></div><section id="dashboard" class="page active">
       <div class="kpis"><div class="kpi"><i>📦</i><div><span>Embalagens</span><strong id="kEmb">0</strong></div></div><div class="kpi"><i>🧾</i><div><span>Itens no pedido</span><strong id="kItens">0</strong></div></div><div class="kpi"><i>📊</i><div><span>Total a pedir</span><strong id="kPedir">0</strong></div></div><div class="kpi"><i>🔄</i><div><span>Status</span><strong id="kStatus">Local</strong></div></div></div>
       <div class="card"><div class="toolbar"><h3 style="margin:0;flex:1">Últimos itens do pedido</h3><button class="btn blue" style="width:auto" data-go="itens">Ver todos</button></div><div class="table-wrap"><table><thead><tr><th>Data</th><th>Categoria</th><th>Código</th><th>Descrição</th><th>Pedir</th></tr></thead><tbody id="dashRows"></tbody></table></div></div>
     </section>
-    <section id="pedido" class="page"><div class="grid"><section class="card"><h3>Novo pedido</h3><div class="form-grid"><div class="field"><label>Data</label><input type="date" id="data"></div><div class="field"><label>Categoria</label><select id="categoria"></select></div><div class="field full"><label>Embalagem</label><select id="embalagem"></select></div><div class="field full"><label>Estoque atual</label><input type="number" id="estoqueAtual" min="0"></div></div><div class="actions"><button id="addItemBtn" class="btn blue">💾 Adicionar Item</button><button id="gerarPlanilhaBtn" class="btn green">📊 Gerar Planilha</button><button id="limparBtn" class="btn red">🗑️ Limpar Pedido</button></div></section><section class="card"><div class="toolbar"><h3 style="margin:0;flex:1">Itens do pedido</h3><span class="badge">📋 Lista</span></div><div id="pedidoWrap" class="table-wrap"><table id="tabelaItens"><thead><tr><th>Data</th><th>Categoria</th><th>Código</th><th>Descrição</th><th>Capacidade</th><th>Estoque Atual</th><th>Pedir</th><th>Ações</th></tr></thead><tbody></tbody></table><div id="emptyPedido" class="empty-state"><div class="empty-icon">📋</div><strong>Nenhum item no pedido</strong><span>Preencha o formulário para adicionar o primeiro item.</span></div></div></section></div></section>
-    <section id="itens" class="page"><div class="card"><div class="toolbar"><h3 style="margin:0;flex:1">Itens do Pedido</h3><input class="search" id="buscaItens" placeholder="Buscar por código, descrição ou categoria..."><button class="btn green" style="width:auto" id="gerarPlanilhaBtn2">Gerar Planilha</button></div><div class="table-wrap"><table id="tabelaItensCompleta"><thead><tr><th>Data</th><th>Categoria</th><th>Código</th><th>Descrição</th><th>Capacidade</th><th>Estoque Atual</th><th>Pedir</th><th>Ações</th></tr></thead><tbody></tbody></table></div></div></section>
+    <section id="pedido" class="page"><div class="grid"><section class="card"><h3>Novo pedido</h3><div class="form-grid"><div class="field"><label>Data</label><input type="date" id="data"></div><div class="field"><label>Categoria</label><select id="categoria"></select></div><div class="field full"><label>Embalagem</label><select id="embalagem"></select></div><div class="field full"><label>Estoque atual</label><input type="number" id="estoqueAtual" min="0"></div></div><div class="actions"><button id="addItemBtn" class="btn blue">💾 Adicionar Item</button><button id="cancelarPedidoEdit" class="btn outline" hidden type="button">Cancelar edição</button><button id="gerarPlanilhaBtn" class="btn green">📊 Gerar Planilha</button><button id="limparBtn" class="btn red">🗑️ Limpar Pedido</button></div></section><section class="card"><div class="toolbar"><h3 style="margin:0;flex:1">Itens do pedido</h3><span class="badge">📋 Lista</span></div><div id="pedidoWrap" class="table-wrap"><table id="tabelaItens"><thead><tr><th>Data</th><th>Categoria</th><th>Código</th><th>Descrição</th><th>Capacidade</th><th>Estoque Atual</th><th>Pedir</th><th>Ações</th></tr></thead><tbody></tbody></table><div id="emptyPedido" class="empty-state"><div class="empty-icon">📋</div><strong>Nenhum item no pedido</strong><span>Preencha o formulário para adicionar o primeiro item.</span></div></div></section></div></section>
+    <section id="itens" class="page"><div class="card"><div class="toolbar"><h3 style="margin:0;flex:1">Itens do Pedido</h3><input class="search" id="buscaItens" placeholder="Buscar por código, descrição ou categoria..."><button type="button" class="btn green" style="width:auto" id="historicoExcel">Histórico Excel</button><button class="btn green" style="width:auto" id="gerarPlanilhaBtn2">Gerar Planilha</button></div><div class="table-wrap"><table id="tabelaItensCompleta"><thead><tr><th>Data</th><th>Categoria</th><th>Código</th><th>Descrição</th><th>Capacidade</th><th>Estoque Atual</th><th>Pedir</th><th>Ações</th></tr></thead><tbody></tbody></table></div></div></section>
     <section id="gerenciar" class="page"><div class="card"><div class="toolbar"><h3 style="margin:0;flex:1">Gerenciar Embalagens</h3><span class="badge">Sincronização automática</span></div><div class="tabs"><button class="tab active" data-tab="add">Adicionar</button><button class="tab" data-tab="edit">Editar/Remover</button></div><div id="tab-add" class="tab-content active"><div class="form-grid"><div class="field"><label>Categoria</label><input id="novaCategoria"></div><div class="field"><label>Código</label><input id="novoCodigo"></div><div class="field full"><label>Nome</label><input id="novoNome"></div><div class="field full"><label>Capacidade</label><input id="novaCapacidade" type="number"></div></div><button id="btnAdicionar" class="btn blue">➕ Adicionar Embalagem</button></div><div id="tab-edit" class="tab-content"><div class="toolbar"><input class="search" id="buscaEmb" placeholder="Buscar embalagem..."></div><div class="table-wrap"><table id="tabelaEmbalagens"><thead><tr><th>Categoria</th><th>Código</th><th>Nome</th><th>Capacidade</th><th>Ações</th></tr></thead><tbody></tbody></table></div></div></div></section>
-    <section id="config" class="page"><div class="card"><h3>Configurações</h3><p>O sistema funciona mesmo sem internet e sincroniza as alterações quando a conexão estiver disponível.</p><div class="actions"><button id="btnBackup" class="btn green">⬇️ Exportar Backup Local</button><button id="btnImportar" class="btn blue">⬆️ Importar Backup Local</button><button id="btnAtualizar" class="btn purple">🔄 Atualizar dados online</button><button id="btnCheckUpdate" class="btn blue">🚀 Verificar atualizações</button></div><div class="version-line"><span>Versão do app</span><small id="appVersionLabel">2026.10.25.5</small></div><input type="file" id="fileBackup" accept="application/json" style="display:none"></div></section>
-    <footer class="footer">🛡️ <strong>Controle de Embalagens</strong> • Criado por Marina Martins Costa • Versão 2026.10.25.5 • Sincronização automática</footer>
+    <section id="operadores" class="page"><div class="master-panel"><div class="card master-card"><h2>👥 Operadores</h2><p>Cadastro único dos dois aplicativos. Somente Masters podem gerenciar os acessos.</p><div class="master-notice">Exclusão revoga o acesso nos dois aplicativos, sem apagar pedidos, expedições ou histórico. Os dois Masters são protegidos.</div><form id="masterForm"><h3 id="masterTitulo">Cadastrar operador</h3><label for="masterNome">Nome</label><input id="masterNome" required maxlength="100" autocomplete="off"><label for="masterLogin">Usuário</label><input id="masterLogin" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9][a-zA-Z0-9._-]{2,31}" autocapitalize="none" spellcheck="false" autocomplete="off"><div id="masterSenhaWrap"><label for="masterSenha">Senha inicial (mínimo 8 caracteres)</label><span class="password-eye-wrap"><input id="masterSenha" type="password" minlength="8" maxlength="128" required autocomplete="new-password"><button type="button" class="password-eye" data-reveal-password="masterSenha" aria-label="Mostrar senha" aria-pressed="false" title="Mostrar senha">👁</button></span></div><div class="master-actions"><button type="submit" id="masterSalvar" class="master-primary">Cadastrar</button><button type="button" id="masterCancelar" class="master-secondary" hidden>Cancelar</button></div></form><p id="masterStatus" role="status"></p></div><div class="card master-card"><div class="master-row-top"><h3>Acessos cadastrados</h3><button type="button" id="masterAtualizar" class="master-secondary">Atualizar lista</button></div><label for="masterBusca">Buscar nome ou usuário</label><input id="masterBusca" type="search" placeholder="Buscar operador"><div id="masterLista"></div></div></div></section><section id="config" class="page"><div class="card"><h3>Configurações</h3><p>O sistema funciona mesmo sem internet e sincroniza as alterações quando a conexão estiver disponível.</p><div class="actions"><button id="btnBackup" class="btn green">⬇️ Exportar Backup Local</button><button id="btnImportar" class="btn blue">⬆️ Importar Backup Local</button><button id="btnAtualizar" class="btn purple">🔄 Atualizar dados online</button><button id="btnCheckUpdate" class="btn blue">🚀 Verificar atualizações</button></div><div class="version-line"><span>Versão do app</span><small id="appVersionLabel">2026.10.25.8</small></div><input type="file" id="fileBackup" accept="application/json" style="display:none"></div></section>
+    <footer class="footer">🛡️ <strong>Controle de Embalagens</strong> • Criado por Marina Martins Costa • Versão 2026.10.25.8 • Sincronização automática</footer>
   </main>
 </div>
 <nav class="mobile-bottom-nav" aria-label="Menu mobile">
@@ -266,14 +266,26 @@ button.btn-sm.del{background:#B43D38!important;color:#FFFFFF!important;border:0!
   <button data-go="pedido"><span>📝</span>Novo</button>
   <button data-go="itens"><span>📋</span>Itens</button>
   <button data-go="gerenciar"><span>📦</span>Emb.</button>
-  <button data-go="config"><span>⚙️</span>Ajustes</button>
+  <button data-go="operadores" data-master-only hidden><span>👥</span>Operadores</button><button data-go="config"><span>⚙️</span>Ajustes</button>
 </nav>
 <div id="updateBanner" class="update-banner"><div class="update-icon">🚀</div><div class="update-content"><strong>Nova versão disponível</strong><span>Uma atualização foi baixada. Toque em atualizar para aplicar agora.</span><div class="update-actions"><button id="updateNow" class="update-now">Atualizar agora</button><button id="updateLater" class="update-later">Depois</button></div></div></div><div id="toast" class="toast"></div>
 <script>
 const SUPABASE_URL='https://yozpvgzmaztqmtzerokz.supabase.co';
 const SUPABASE_KEY='sb_publishable_9sirQ0FqmJXRnk1beQgmSA_Yq_Enp7C';
 const supabaseClient=(window.supabase&&SUPABASE_URL&&SUPABASE_KEY)?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
-const APP_VERSION='2026.10.25.5';
+const APP_VERSION='2026.10.25.8';
+ 
+let operador=null, autorizado=false, autenticando=false;
+function mostrarLogin(msg=''){window.embMaskPassword?.('embPassword');autorizado=false;operador=null;window.atualizarNavMaster?.();document.getElementById('embAuthBar').hidden=true;document.getElementById('embLoginMessage').textContent=msg;const d=document.getElementById('embLogin');if(!d.open)d.showModal();}
+async function validarAcesso(session){if(!session?.user?.id||!navigator.onLine)return false;const {data,error}=await supabaseClient.rpc('emb_integracao_perfil');if(error||!data||data.id!==session.user.id)throw Error('Acesso ainda não autorizado. Fale com a responsável.');operador={...session.user,...data};autorizado=true;document.getElementById('embAuthBar').hidden=false;document.getElementById('embOperador').textContent='Operador: '+(operador.nome+' ('+operador.login+')');const d=document.getElementById('embLogin');if(d.open)d.close();window.atualizarNavMaster?.();return true;}
+async function conferirOperadorAtual(){if(!autorizado||!operador)return false;const {data,error}=await supabaseClient.rpc('emb_integracao_perfil');if(error||!data||data.id!==operador.id){mostrarLogin('Sessão mudou ou acesso revogado. Entre novamente.');return false;}return true;}
+async function iniciarAcesso(){if(!supabaseClient){mostrarLogin('Conexão indisponível.');return false;}try{const {data,error}=await supabaseClient.auth.getSession();if(error)throw error;if(await validarAcesso(data.session))return true;mostrarLogin('Entre para continuar.');return false;}catch(e){mostrarLogin(e.message);return false;}}
+function configurarAcesso(onReady,onExit,required){const form=document.getElementById('embLoginForm'),dlg=document.getElementById('embLogin');dlg.addEventListener('cancel',e=>{if(required())e.preventDefault()});
+form.onsubmit=async e=>{e.preventDefault();if(autenticando)return;autenticando=true;document.getElementById('embEntrar').disabled=true;try{if(!supabaseClient)throw Error('Conexão indisponível.');const {data,error}=await supabaseClient.auth.signInWithPassword({email:document.getElementById('embEmail').value.trim().toLowerCase()+'@contas.embalagens.invalid',password:document.getElementById('embPassword').value});if(error)throw Error('Não foi possível entrar. Confira usuário e senha.');document.getElementById('embPassword').value='';if(!await validarAcesso(data.session))throw Error('Acesso não confirmado.');await onReady();}catch(err){mostrarLogin(err.message);}finally{autenticando=false;document.getElementById('embEntrar').disabled=false;}};
+document.getElementById('embSair').onclick=async()=>{autorizado=false;operador=null;window.atualizarNavMaster?.();await onExit();try{await supabaseClient.auth.signOut({scope:'local'});}catch{}mostrarLogin('Sessão encerrada.');};
+}
+async function listarTodos(cliente,tabela,colunas='*',campo='id'){let rows=[];for(let i=0;i<100000;i+=500){const {data,error}=await cliente.from(tabela).select(colunas).order(campo,{ascending:true}).range(i,i+499);if(error)throw error;if(!Array.isArray(data))throw Error('Resposta inválida');rows.push(...data);if(data.length<500)return rows;}throw Error('Limite de leitura excedido');}
+
 const basePadrao=[
 {categoria:'PRIMÁRIA',codigo:'ETJ.001',nome:'Estojo 06 - Grande Raiar',capacidade:60},{categoria:'PRIMÁRIA',codigo:'ETJ.010',nome:'Estojo 10 - Médio Raiar',capacidade:80},{categoria:'PRIMÁRIA',codigo:'ETJ.003',nome:'Estojo 10 - Grande Raiar',capacidade:225},{categoria:'PRIMÁRIA',codigo:'ETJ.004',nome:'Estojo 10 - Jumbo Raiar',capacidade:80},{categoria:'PRIMÁRIA',codigo:'ETJ.005',nome:'Estojo 10 - Grande HNT',capacidade:40},{categoria:'PRIMÁRIA',codigo:'ETJ.006',nome:'Estojo 10 - Grande Raízs',capacidade:40},{categoria:'PRIMÁRIA',codigo:'ETJ.007',nome:'Estojo 10 - Grande Taeq',capacidade:40},{categoria:'PRIMÁRIA',codigo:'ETJ.008',nome:'Estojo 10 - Grande Mambo',capacidade:40},{categoria:'PRIMÁRIA',codigo:'ETJ.012',nome:'Estojo 10 - Grande Carrefour BIO',capacidade:40},{categoria:'PRIMÁRIA',codigo:'ETJ.011',nome:'Estojo 10 - Grande Benassi',capacidade:40},{categoria:'PRIMÁRIA',codigo:'ETJ.013',nome:'Estojo 18 - Grande Raiar',capacidade:32},{categoria:'PRIMÁRIA',codigo:'BDJ.001',nome:'Bandeja 30 Ovos - Polpa',capacidade:30},{categoria:'PRIMÁRIA',codigo:'BLT.001',nome:'Blister 20 - Grande Raiar',capacidade:50},{categoria:'PRIMÁRIA',codigo:'BLT.002',nome:'Blister 20 - Grande Sams',capacidade:10},{categoria:'PRIMÁRIA',codigo:'BLT.003',nome:'Blister 20 - Grande HNT',capacidade:10},{categoria:'PRIMÁRIA',codigo:'BLT.005',nome:'Blister 10 Ovos - OBA',capacidade:16},{categoria:'PRIMÁRIA',codigo:'BLT.006',nome:'Blister 20 - Grande OBA',capacidade:10},{categoria:'PRIMÁRIA',codigo:'BLT.009',nome:'Blister 30 - Grande Raiar',capacidade:15},{categoria:'PRIMÁRIA',codigo:'BLT.010',nome:'Blister 20 - Médio Raiar',capacidade:15},{categoria:'PRIMÁRIA',codigo:'BLT.011',nome:'Blister 30 - Médio Raiar',capacidade:10},{categoria:'PRIMÁRIA',codigo:'BLT.008',nome:'Blister 20 - Grande Benassi',capacidade:5},{categoria:'PRIMÁRIA',codigo:'BLT.007',nome:'Blister 20 - Grande Taeq',capacidade:10},{categoria:'PRIMÁRIA',codigo:'BLT.012',nome:'Blister 20 - Grande Sitio Verde',capacidade:10},{categoria:'PRIMÁRIA',codigo:'TMP.001',nome:'Tampa 30 Ovos - PVC',capacidade:4},{categoria:'PRIMÁRIA',codigo:'TMP.002',nome:'Tampa 30 Ovos - Polpa',capacidade:10},{categoria:'PRIMÁRIA',codigo:'ENC.001',nome:'Plástico Encolhível - Selagem',capacidade:2},{categoria:'SECUNDÁRIA',codigo:'CXA.001',nome:'Caixa 240/360 - Bandeja 30 Ovos',capacidade:600},{categoria:'SECUNDÁRIA',codigo:'CXA.002',nome:'Caixa 90 - Estojo 06 Ovos',capacidade:800},{categoria:'SECUNDÁRIA',codigo:'CXA.003',nome:'Caixa 240 - Estojo 10 Jumbo',capacidade:600},{categoria:'SECUNDÁRIA',codigo:'CXA.005',nome:'Caixa 240 - Estojo 10',capacidade:1400},{categoria:'SECUNDÁRIA',codigo:'CXA.006',nome:'Caixa 240 - Blister 20 Ovos',capacidade:1600},{categoria:'SECUNDÁRIA',codigo:'CXA.007',nome:'Caixa 240 - Blister 30 Ovos',capacidade:600},{categoria:'SECUNDÁRIA',codigo:'CXA.008',nome:'Caixa 270 - Estojo 18 Ovos',capacidade:300},{categoria:'DIVISÓRIAS',codigo:'DIV.001',nome:'Divisória 240/360 - Bandeja 30 Ovos',capacidade:1600},{categoria:'DIVISÓRIAS',codigo:'DIV.002',nome:'Divisória 90 - Estojo 06 Ovos',capacidade:2000},{categoria:'DIVISÓRIAS',codigo:'DIV.003',nome:'Divisória 240 - Estojo 10 Jumbo',capacidade:1500},{categoria:'DIVISÓRIAS',codigo:'DIV.005',nome:'Divisória 240 - Estojo 10',capacidade:2000},{categoria:'DIVISÓRIAS',codigo:'DIV.006',nome:'Divisória 240 - Blister 20 Ovos',capacidade:4800},{categoria:'DIVISÓRIAS',codigo:'DIV.007',nome:'Divisória 240 - Blister 30 Ovos',capacidade:1600},{categoria:'DIVISÓRIAS',codigo:'DIV.008',nome:'Divisória 270 - Estojo 18 Ovos',capacidade:750},{categoria:'OUTROS',codigo:'FIT.001',nome:'Fita Adesiva - Transparente',capacidade:15},{categoria:'OUTROS',codigo:'RBB.001',nome:'Ribbon',capacidade:5},{categoria:'OUTROS',codigo:'ETQ.001',nome:'Etiqueta Couche 100x130',capacidade:5},{categoria:'OUTROS',codigo:'ETQ.005',nome:'Etiqueta Couche 33x21x3',capacidade:5},{categoria:'OUTROS',codigo:'ENC.002',nome:'Cinta do Estojo de 06 (Sampling)',capacidade:0},{categoria:'OUTROS',codigo:'CNT.001',nome:'Cantoneira',capacidade:25},{categoria:'OUTROS',codigo:'STC.001',nome:'Strecht',capacidade:40},{categoria:'RÓTULOS',codigo:'RTL.003',nome:'Rótulo Papel 30 Ovos - Jumbo Raiar',capacidade:10},{categoria:'RÓTULOS',codigo:'RTL.014',nome:'Rótulo Cinta Estojo 10 - Grande Oba',capacidade:30},{categoria:'RÓTULOS',codigo:'RTL.020',nome:'Rótulo Papel 30 Ovos - Médio Raiar',capacidade:10}
 ];
@@ -283,10 +295,12 @@ let itensPedido=JSON.parse(localStorage.getItem('itensPedido')||'[]');
 let offlineQueue=JSON.parse(localStorage.getItem('offlineQueueEmbalagens')||'[]');
 let realtimeStarted=false;
 let isApplyingRemote=false;
+let editarId=null;let enviosPorPedido=new Map();let consultaConfirmada=false;
 
 function $(id){return document.getElementById(id)}
 function uuid(){return (crypto&&crypto.randomUUID)?crypto.randomUUID():'id-'+Date.now()+'-'+Math.random().toString(16).slice(2)}
-function toast(t,s=''){const el=document.createElement('div');el.className='toast-item';el.innerHTML=t+(s?`<small>${s}</small>`:'');$('toast').appendChild(el);setTimeout(()=>{el.style.opacity='0';el.style.transform='translateY(10px)';setTimeout(()=>el.remove(),260)},3200)}
+function escEmb(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function toast(t,s=''){const el=document.createElement('div');el.className='toast-item';el.textContent=t;if(s){const small=document.createElement('small');small.textContent=s;el.appendChild(small);}$('toast').appendChild(el);setTimeout(()=>{el.style.opacity='0';el.style.transform='translateY(10px)';setTimeout(()=>el.remove(),260)},3200)}
 function setSync(state,text){
   const dot=$('syncDot');
   if(dot) dot.className='dot '+(state==='ok'?'ok':state==='off'?'off':'');
@@ -299,14 +313,15 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
   function formatDateBR(d){if(!d)return'';const p=d.split('-');return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:d}
   function normalizarItemPedido(i){return {id:i.id||uuid(),data:i.data,categoria:i.categoria,codigo:i.codigo,descricao:i.descricao,capacidade:Number(i.capacidade||0),estoqueAtual:Number(i.estoque_atual ?? i.estoqueAtual ?? 0),pedir:Number(i.pedir||0)}}
   function pedidoParaSupabase(i){return {id:i.id||uuid(),data:i.data,categoria:i.categoria,codigo:i.codigo,descricao:i.descricao,capacidade:Number(i.capacidade||0),estoque_atual:Number(i.estoqueAtual||0),pedir:Number(i.pedir||0)}}
-  function onlinePronto(){return !!(supabaseClient && navigator.onLine)}
+  function onlinePronto(){return !!(supabaseClient && navigator.onLine && autorizado && operador)}
   let servidorConferido={embalagens:false,pedidos:false};
   let realtimeConectado={embalagens:false,pedidos:false};
   let sincronizacaoEmCurso=null;
   let ultimoAvisoFalha=0;
   function atualizarStatusSync(){
-    if(!supabaseClient){setSync('off','Modo local');return}
+    if(!supabaseClient||!autorizado){setSync('off','Entre para sincronizar');return}
     if(!navigator.onLine){setSync('off','Offline');return}
+    if(offlineQueue.some(op=>!op.operatorId||op.operatorId!==operador?.id)){setSync('pending','Pendências anteriores preservadas · revisar backup');return}
     if(offlineQueue.length){setSync('pending',`Pendente (${offlineQueue.length})`);return}
     if(!servidorConferido.embalagens||!servidorConferido.pedidos){setSync('off','Servidor não confirmado');return}
     if(!realtimeConectado.embalagens||!realtimeConectado.pedidos){setSync('ok','Conectado · atualização periódica');return}
@@ -320,7 +335,7 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
     }
   }
   function enfileirar(op){
-    const registro={...op,operationId:uuid(),createdAt:new Date().toISOString()};
+    const registro={...op,operationId:uuid(),createdAt:new Date().toISOString(),operatorId:operador?.id};
     offlineQueue.push(registro);
     salvarFila();
     atualizarStatusSync();
@@ -360,20 +375,21 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
     }
   }
   async function carregarPedidoRemoto(){
-    if(!onlinePronto()){servidorConferido.pedidos=false;atualizarStatusSync();return false}
+    if(!onlinePronto()){consultaConfirmada=false;servidorConferido.pedidos=false;atualizarStatusSync();return false}
     try{
-      const {data,error}=await supabaseClient.from('pedidos_embalagens').select('*').order('created_at',{ascending:true});
-      if(error)throw error;
+      const [data,envios]=await Promise.all([listarTodos(supabaseClient,'pedidos_embalagens'),listarTodos(supabaseClient,'emb_integracao_movimentos','pedido_id,tipo,volume,id')]);
+      enviosPorPedido=new Map();for(const h of envios){if(h.tipo==='ENVIO')enviosPorPedido.set(h.pedido_id,(enviosPorPedido.get(h.pedido_id)||0)+Number(h.volume));}
+      consultaConfirmada=true;
       if(!Array.isArray(data))throw new Error('Resposta inválida para pedidos');
       if(!offlineQueue.some(x=>x.table==='pedidos_embalagens')){
-        itensPedido=data.map(normalizarItemPedido);
+        itensPedido=data.filter(i=>!i.arquivado_em).map(normalizarItemPedido);
         salvarPedido();
       }
       servidorConferido.pedidos=true;
       atualizarStatusSync();
       return true;
     }catch(e){
-      servidorConferido.pedidos=false;
+      consultaConfirmada=false;servidorConferido.pedidos=false;
       atualizarStatusSync();
       avisarFalhaSync('Falha ao consultar pedidos',e);
       return false;
@@ -382,6 +398,7 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
   async function processarFilaOffline(){
     if(sincronizacaoEmCurso)return sincronizacaoEmCurso;
     if(!onlinePronto()){atualizarStatusSync();return false}
+    if(!await conferirOperadorAtual())return false;
     if(!offlineQueue.length){atualizarStatusSync();return true}
     sincronizacaoEmCurso=(async()=>{
       const lote=offlineQueue.slice();
@@ -389,6 +406,7 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
       const tabelasComFalha=new Set();
       let concluidas=0;
       for(const op of lote){
+        if(!op.operatorId||op.operatorId!==operador?.id){restante.push(op);tabelasComFalha.add(op.table);continue}
         if(tabelasComFalha.has(op.table)){restante.push(op);continue}
         try{
           if(op.table==='embalagens'){
@@ -407,6 +425,8 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
             if(op.action==='insert'){
               const {error}=await supabaseClient.from('pedidos_embalagens').upsert([op.payload],{onConflict:'id'});
               if(error)throw error;
+            }else if(op.action==='archive'){
+              const {error}=await supabaseClient.from('pedidos_embalagens').update({arquivado_em:new Date().toISOString()}).eq('id',op.id).is('arquivado_em',null);if(error)throw error;
             }else if(op.action==='delete'){
               const {error}=await supabaseClient.from('pedidos_embalagens').delete().eq('id',op.id);
               if(error)throw error;
@@ -459,43 +479,66 @@ function salvarFila(){localStorage.setItem('offlineQueueEmbalagens',JSON.stringi
         atualizarStatusSync();
       });
   }
-function montarCategorias(){const cats=[...new Set(embalagensBase.map(e=>e.categoria))].sort();const current=$('categoria').value;$('categoria').innerHTML='<option value="">Selecione</option>'+cats.map(c=>`<option>${c}</option>`).join('');if(current)$('categoria').value=current;$('categoria').onchange=()=>montarEmbalagens($('categoria').value);if($('categoria').value)montarEmbalagens($('categoria').value)}
-function montarEmbalagens(cat){const list=embalagensBase.filter(e=>e.categoria===cat);const current=$('embalagem').value;$('embalagem').innerHTML='<option value="">Selecione</option>'+list.map(e=>`<option value="${e.codigo}">${e.codigo} - ${e.nome} (Cap: ${e.capacidade})</option>`).join('');if(current)$('embalagem').value=current}
+function montarCategorias(){const cats=[...new Set(embalagensBase.map(e=>e.categoria))].sort();const current=$('categoria').value;$('categoria').innerHTML='<option value="">Selecione</option>'+cats.map(c=>`<option>${escEmb(c)}</option>`).join('');if(current)$('categoria').value=current;$('categoria').onchange=()=>montarEmbalagens($('categoria').value);if($('categoria').value)montarEmbalagens($('categoria').value)}
+function montarEmbalagens(cat){const list=embalagensBase.filter(e=>e.categoria===cat);const current=$('embalagem').value;$('embalagem').innerHTML='<option value="">Selecione</option>'+list.map(e=>`<option value="${escEmb(e.codigo)}">${escEmb(e.codigo)} - ${escEmb(e.nome)} (Cap: ${e.capacidade})</option>`).join('');if(current)$('embalagem').value=current}
+function limparEdicaoPedido(){editarId=null;$('addItemBtn').textContent='💾 Adicionar Item';$('cancelarPedidoEdit').hidden=true;$('estoqueAtual').value='';}
 async function adicionarItem(){
+    if(!autorizado||!operador){mostrarLogin('Entre para registrar pedidos.');return;}
     const data=$('data').value,categoria=$('categoria').value,codigo=$('embalagem').value,estoqueAtual=Number($('estoqueAtual').value||0);
-    if(!data||!categoria||!codigo){toast('Preencha todos os campos');return}
-    const b=embalagensBase.find(e=>e.codigo===codigo);
-    if(!b){toast('Embalagem não encontrada');return}
+    if(!data||!categoria||!codigo||!Number.isSafeInteger(estoqueAtual)||estoqueAtual<0){toast('Preencha todos os campos');return}
+    const b=embalagensBase.find(e=>e.codigo===codigo);if(!b){toast('Embalagem não encontrada');return}
     const pedir=Math.max(Number(b.capacidade||0)-estoqueAtual,0);
-    const item={id:uuid(),data,categoria,codigo,descricao:b.nome,capacidade:Number(b.capacidade||0),estoqueAtual,pedir};
-    itensPedido.push(item);salvarPedido();$('estoqueAtual').value='';renderAll();
-    await registrarOperacao({table:'pedidos_embalagens',action:'insert',payload:pedidoParaSupabase(item)},'Item adicionado');
-  }
-  function editarItem(index){
+    const id=editarId||uuid(),original=itensPedido.find(i=>i.id===id),enviado=enviosPorPedido.get(id)||0;
+    if(editarId&&!original){toast('Pedido não localizado. Atualize os dados.');return}
+    if(enviado>0&&(codigo!==original.codigo||categoria!==original.categoria||data!==original.data||pedir<enviado)){toast('Pedido com expedição registrada','Preserve o código, data e volume já expedido.');return;}
+    const item={id,data,categoria,codigo,descricao:b.nome,capacidade:Number(b.capacidade||0),estoqueAtual,pedir};
+    if(original)itensPedido[itensPedido.findIndex(i=>i.id===id)]=item;else itensPedido.push(item);
+    salvarPedido();limparEdicaoPedido();renderAll();
+    await registrarOperacao({table:'pedidos_embalagens',action:'insert',payload:pedidoParaSupabase(item)},original?'Pedido ajustado':'Item adicionado');
+}
+function editarItem(index){
     const item=itensPedido[index];if(!item)return;
-    goPage('pedido');$('data').value=item.data;$('categoria').value=item.categoria;montarEmbalagens(item.categoria);$('embalagem').value=item.codigo;$('estoqueAtual').value=item.estoqueAtual;excluirItem(index,true);
-  }
-  async function excluirItem(index,semConfirmar=false){
+    editarId=item.id;goPage('pedido');$('data').value=item.data;$('categoria').value=item.categoria;montarEmbalagens(item.categoria);$('embalagem').value=item.codigo;$('estoqueAtual').value=item.estoqueAtual;
+    $('addItemBtn').textContent='Salvar edição';$('cancelarPedidoEdit').hidden=false;
+}
+async function excluirItem(index){
     const item=itensPedido[index];if(!item)return;
-    if(!semConfirmar&&!confirm('Deseja excluir este item?'))return;
-    itensPedido.splice(index,1);salvarPedido();renderAll();
-    await registrarOperacao({table:'pedidos_embalagens',action:'delete',id:item.id},semConfirmar?'Item preparado para edição':'Item removido');
-  }
+    if(!autorizado||!onlinePronto()||!consultaConfirmada){toast('Conecte-se para conferir o pedido antes de excluir.');return;}
+    const enviado=enviosPorPedido.get(item.id)||0;
+    if(enviado>0&&enviado<item.pedir){toast('Pedido parcialmente expedido','Conclua o atendimento antes de remover.');return;}
+    if(!confirm(enviado>=item.pedir&&item.pedir>0?'Remover pedido finalizado da lista? Histórico preservado.':'Deseja excluir este item?'))return;
+    const ok=await registrarOperacao({table:'pedidos_embalagens',action:enviado>=item.pedir&&item.pedir>0?'archive':'delete',id:item.id},'Solicitação de exclusão');
+    if(ok){itensPedido=itensPedido.filter(i=>i.id!==item.id);salvarPedido();renderAll();}
+}
 function rowsPedido(filter=''){const q=filter.toLowerCase();return itensPedido.map((i,index)=>({...i,index})).filter(i=>!q||[i.data,i.categoria,i.codigo,i.descricao].join(' ').toLowerCase().includes(q))}
-function renderTabelaBody(){const rows=rowsPedido('');document.querySelector('#tabelaItens tbody').innerHTML=rows.map(i=>`<tr><td>${formatDateBR(i.data)}</td><td>${i.categoria}</td><td>${i.codigo}</td><td>${i.descricao}</td><td>${i.capacidade}</td><td>${i.estoqueAtual}</td><td><strong>PEDIDO ${i.pedir}</strong></td><td><button class="btn-sm edit" onclick="editarItem(${i.index})">Editar</button><button class="btn-sm del" onclick="excluirItem(${i.index})">Excluir</button></td></tr>`).join('');const q=$('buscaItens')?.value||'';const rows2=rowsPedido(q);document.querySelector('#tabelaItensCompleta tbody').innerHTML=rows2.map(i=>`<tr><td>${formatDateBR(i.data)}</td><td>${i.categoria}</td><td>${i.codigo}</td><td>${i.descricao}</td><td>${i.capacidade}</td><td>${i.estoqueAtual}</td><td><strong>PEDIDO ${i.pedir}</strong></td><td><button class="btn-sm edit" onclick="editarItem(${i.index})">Editar</button><button class="btn-sm del" onclick="excluirItem(${i.index})">Excluir</button></td></tr>`).join('');$('emptyPedido').classList.toggle('show',itensPedido.length===0);$('pedidoWrap').classList.toggle('empty',itensPedido.length===0)}
+function renderTabelaBody(){const rows=rowsPedido('');document.querySelector('#tabelaItens tbody').innerHTML=rows.map(i=>`<tr><td>${formatDateBR(i.data)}</td><td>${escEmb(i.categoria)}</td><td>${escEmb(i.codigo)}</td><td>${escEmb(i.descricao)}</td><td>${i.capacidade}</td><td>${i.estoqueAtual}</td><td><strong>PEDIDO ${i.pedir}</strong><br><small>${consultaConfirmada?'Enviado: '+(enviosPorPedido.get(i.id)||0)+' · Pendente: '+Math.max(i.pedir-(enviosPorPedido.get(i.id)||0),0):'Aguardando sincronização'}</small></td><td><button class="btn-sm edit" onclick="editarItem(${i.index})">Editar</button><button class="btn-sm del" onclick="excluirItem(${i.index})">Excluir</button></td></tr>`).join('');const q=$('buscaItens')?.value||'';const rows2=rowsPedido(q);document.querySelector('#tabelaItensCompleta tbody').innerHTML=rows2.map(i=>`<tr><td>${formatDateBR(i.data)}</td><td>${escEmb(i.categoria)}</td><td>${escEmb(i.codigo)}</td><td>${escEmb(i.descricao)}</td><td>${i.capacidade}</td><td>${i.estoqueAtual}</td><td><strong>PEDIDO ${i.pedir}</strong><br><small>${consultaConfirmada?'Enviado: '+(enviosPorPedido.get(i.id)||0)+' · Pendente: '+Math.max(i.pedir-(enviosPorPedido.get(i.id)||0),0):'Aguardando sincronização'}</small></td><td><button class="btn-sm edit" onclick="editarItem(${i.index})">Editar</button><button class="btn-sm del" onclick="excluirItem(${i.index})">Excluir</button></td></tr>`).join('');$('emptyPedido').classList.toggle('show',itensPedido.length===0);$('pedidoWrap').classList.toggle('empty',itensPedido.length===0)}
 function renderAll(){montarCategorias();renderTabelaBody();renderEmbalagens();renderDashboard()}
-function renderDashboard(){const totalPedir=itensPedido.reduce((s,i)=>s+Number(i.pedir||0),0);$('kEmb').textContent=embalagensBase.length;$('kItens').textContent=itensPedido.length;$('kPedir').textContent=totalPedir;$('sideEmb').textContent=embalagensBase.length;$('sideItens').textContent=itensPedido.length;$('sidePedir').textContent=totalPedir;const ult=itensPedido.slice(-7).reverse();$('dashRows').innerHTML=ult.map(i=>`<tr><td>${formatDateBR(i.data)}</td><td>${i.categoria}</td><td>${i.codigo}</td><td>${i.descricao}</td><td><strong>${i.pedir}</strong></td></tr>`).join('')||'<tr><td colspan="5">Nenhum item adicionado.</td></tr>'}
+function renderDashboard(){const totalPedir=itensPedido.reduce((s,i)=>s+Number(i.pedir||0),0);$('kEmb').textContent=embalagensBase.length;$('kItens').textContent=itensPedido.length;$('kPedir').textContent=totalPedir;$('sideEmb').textContent=embalagensBase.length;$('sideItens').textContent=itensPedido.length;$('sidePedir').textContent=totalPedir;const ult=itensPedido.slice(-7).reverse();$('dashRows').innerHTML=ult.map(i=>`<tr><td>${formatDateBR(i.data)}</td><td>${escEmb(i.categoria)}</td><td>${escEmb(i.codigo)}</td><td>${escEmb(i.descricao)}</td><td><strong>${i.pedir}</strong></td></tr>`).join('')||'<tr><td colspan="5">Nenhum item adicionado.</td></tr>'}
 function gerarPlanilha(){if(!itensPedido.length){toast('Nenhum item no pedido');return}const dados=[['Data','Categoria','Código','Descrição','Estoque','Pedir'],...itensPedido.map(i=>[formatDateBR(i.data),i.categoria,i.codigo,i.descricao,i.estoqueAtual,i.pedir])];const wb=XLSX.utils.book_new();const ws=XLSX.utils.aoa_to_sheet(dados);XLSX.utils.book_append_sheet(wb,ws,'Pedido');XLSX.writeFile(wb,'pedido_embalagens.xlsx');toast('Planilha gerada','Arquivo pedido_embalagens.xlsx')}
+async function historicoExcel(){
+ if(!onlinePronto()){toast('Conecte-se para baixar o histórico.');return;}
+ try{
+  const [pedidos,mov,audit]=await Promise.all([listarTodos(supabaseClient,'pedidos_embalagens'),listarTodos(supabaseClient,'emb_integracao_movimentos'),listarTodos(supabaseClient,'emb_integracao_pedidos_auditoria')]);
+  const wb=XLSX.utils.book_new(),env=mov.filter(x=>x.tipo==='ENVIO'),tot=new Map();for(const h of env)tot.set(h.pedido_id,(tot.get(h.pedido_id)||0)+Number(h.volume));
+  const rows=pedidos.map(x=>({ID:x.id,Data:x.data,Categoria:x.categoria,Código:x.codigo,Descrição:x.descricao,Solicitado:x.pedir,Expedido:tot.get(x.id)||0,Pendente:Math.max(x.pedir-(tot.get(x.id)||0),0),Arquivado:x.arquivado_em||'',Operador_arquivo:x.arquivado_por||''}));
+  const hist=env.map(x=>({Protocolo:x.id,Pedido:x.pedido_id,Data:x.criado,Código:x.pedido_snapshot?.codigo,NF:x.antes?.nf,Volume:x.volume,Operador:x.operador_nome||x.operador,Usuário:x.operador_login||"",Nota_finalizada:x.nf_finalizada?'Sim':'Não'}));
+  const changes=audit.map(x=>({Protocolo:x.id,Pedido:x.pedido_id,Data:x.criado,Operador:x.operador_nome||x.operador,Usuário:x.operador_login||"",Tipo:x.tipo,Antes:JSON.stringify(x.antes||{}),Depois:JSON.stringify(x.depois||{})}));
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows),'Pedidos');XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(hist),'Expedições');XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(changes),'Alterações');XLSX.writeFile(wb,'historico_controle_embalagens.xlsx');
+ }catch(e){toast('Falha ao baixar histórico','Confira conexão e acesso.');}
+}
 async function limparPedido(){
-    if(!confirm('Deseja limpar o pedido?'))return;
-    const ids=itensPedido.map(i=>i.id).filter(Boolean);
-    itensPedido=[];salvarPedido();
-    offlineQueue=offlineQueue.filter(op=>!(op.table==='pedidos_embalagens'&&op.action==='insert'));salvarFila();
-    renderAll();
-    if(ids.length)await registrarOperacao({table:'pedidos_embalagens',action:'delete_many',ids},'Pedido limpo');
-    else toast('Pedido limpo','Nenhum item restante.');
-  }
+    if(!autorizado||!onlinePronto()||!consultaConfirmada){toast('Conecte-se para conferir pedidos.');return;}
+    if(offlineQueue.length){toast('Há alterações pendentes','Sincronize antes de limpar.');return;}
+    const ids=itensPedido.filter(i=>!(enviosPorPedido.get(i.id)>0)).map(i=>i.id).filter(Boolean);
+    const arquivar=itensPedido.filter(i=>i.pedir>0&&(enviosPorPedido.get(i.id)||0)>=i.pedir).map(i=>i.id);
+    if(!ids.length&&!arquivar.length){toast('Nenhum pedido disponível para limpar.');return;}
+    if(!confirm('Limpar pedidos sem envio e remover concluídos da lista? Parcialmente atendidos permanecerão; histórico preservado.'))return;
+    for(const id of arquivar)await registrarOperacao({table:'pedidos_embalagens',action:'archive',id},'Removendo concluído da lista');
+    if(ids.length)await registrarOperacao({table:'pedidos_embalagens',action:'delete_many',ids},'Limpeza solicitada');
+    await carregarPedidoRemoto();renderAll();
+}
   async function adicionarEmbalagem(){
+ if(!autorizado||!operador){mostrarLogin('Entre para continuar.');return;} 
     const item={categoria:$('novaCategoria').value.trim(),codigo:$('novoCodigo').value.trim(),nome:$('novoNome').value.trim(),capacidade:Number($('novaCapacidade').value||0)};
     if(!item.categoria||!item.codigo||!item.nome){toast('Preencha todos os campos');return}
     embalagensBase=embalagensBase.filter(e=>e.codigo!==item.codigo).concat([item]);salvarBase();
@@ -503,6 +546,7 @@ async function limparPedido(){
     await registrarOperacao({table:'embalagens',action:'upsert',payload:item},'Embalagem adicionada');
   }
   async function editarEmbalagem(codigo){
+ if(!autorizado||!operador){mostrarLogin('Entre para continuar.');return;} 
     const item=embalagensBase.find(e=>e.codigo===codigo);if(!item)return;
     const categoria=prompt('Categoria:',item.categoria);
     const nome=prompt('Nome:',item.nome);
@@ -513,16 +557,25 @@ async function limparPedido(){
     await registrarOperacao({table:'embalagens',action:'update',payload},'Embalagem editada');
   }
   async function removerEmbalagem(codigo){
+ if(!autorizado||!operador){mostrarLogin('Entre para continuar.');return;} 
     if(!confirm('Remover embalagem '+codigo+'?'))return;
     embalagensBase=embalagensBase.filter(e=>e.codigo!==codigo);salvarBase();renderAll();
     await registrarOperacao({table:'embalagens',action:'delete',codigo},'Embalagem removida');
   }
-function renderEmbalagens(){const q=($('buscaEmb')?.value||'').toLowerCase();const list=embalagensBase.filter(e=>!q||[e.categoria,e.codigo,e.nome].join(' ').toLowerCase().includes(q));document.querySelector('#tabelaEmbalagens tbody').innerHTML=list.map(e=>`<tr><td>${e.categoria}</td><td>${e.codigo}</td><td>${e.nome}</td><td>${e.capacidade}</td><td><button class="btn-sm edit" onclick="editarEmbalagem('${e.codigo}')">Editar</button><button class="btn-sm del" onclick="removerEmbalagem('${e.codigo}')">Remover</button></td></tr>`).join('')}
+function renderEmbalagens(){const q=($('buscaEmb')?.value||'').toLowerCase();const list=embalagensBase.filter(e=>!q||[e.categoria,e.codigo,e.nome].join(' ').toLowerCase().includes(q));document.querySelector('#tabelaEmbalagens tbody').innerHTML=list.map(e=>`<tr><td>${escEmb(e.categoria)}</td><td>${escEmb(e.codigo)}</td><td>${escEmb(e.nome)}</td><td>${e.capacidade}</td><td><button class="btn-sm edit" data-emb-edit="${escEmb(e.codigo)}">Editar</button><button class="btn-sm del" data-emb-delete="${escEmb(e.codigo)}">Remover</button></td></tr>`).join('')}
 function exportBackup(){const blob=new Blob([JSON.stringify({embalagensBase,itensPedido,offlineQueue,exportadoEm:new Date().toISOString()},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='backup_embalagens.json';a.click();URL.revokeObjectURL(a.href)}
-function importarBackup(file){const r=new FileReader();r.onload=()=>{try{const data=JSON.parse(r.result);if(Array.isArray(data.embalagensBase)){embalagensBase=data.embalagensBase;salvarBase()}if(Array.isArray(data.itensPedido)){itensPedido=data.itensPedido.map(normalizarItemPedido);salvarPedido()}if(Array.isArray(data.offlineQueue)){offlineQueue=data.offlineQueue;salvarFila()}renderAll();toast('Backup importado')}catch(e){toast('Arquivo inválido')}};r.readAsText(file)}
-function goPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.querySelectorAll('.mobile-bottom-nav button').forEach(b=>b.classList.toggle('active',b.dataset.go===id));window.scrollTo({top:0,behavior:'smooth'});const titles={dashboard:['Dashboard','Visão geral do controle de embalagens'],pedido:['Novo pedido','Adicione itens ao pedido'],itens:['Itens do pedido','Consulta e edição dos itens'],gerenciar:['Gerenciar embalagens','Adicionar, editar e remover embalagens'],config:['Configurações','Backup, atualização e instalação']};$('pageTitle').textContent=titles[id][0];$('pageSub').textContent=titles[id][1]}
+function importarBackup(file){const r=new FileReader();r.onload=async()=>{try{
+ const data=JSON.parse(r.result);if(!Array.isArray(data.embalagensBase)||!data.embalagensBase.length)throw Error('Backup sem cadastro.');
+ if(!onlinePronto())throw Error('Entre e conecte-se para recuperar o cadastro.');
+ const cat=data.embalagensBase,ids=new Set();for(const c of cat){if(!c||typeof c.codigo!=='string'||!c.codigo.trim()||ids.has(c.codigo)||typeof c.categoria!=='string'||!c.categoria.trim()||typeof c.nome!=='string'||!c.nome.trim()||!Number.isSafeInteger(c.capacidade)||c.capacidade<0)throw Error('Cadastro inválido ou código repetido.');ids.add(c.codigo);}
+ if(!confirm('Conferir '+cat.length+' embalagens com o Supabase e recuperar somente as faltantes? Pedidos e pendências atuais serão preservados.'))return;
+ const {data:res,error}=await supabaseClient.rpc('emb_integracao_catalogo_importar',{p_lote:cat});if(error)throw Error(error.message);
+ await carregarBaseRemota();renderAll();toast('Cadastro sincronizado',res.inseridos+' recuperadas; '+res.existentes+' já existentes.');
+ }catch(e){toast('Backup não importado',e.message||'Arquivo inválido.');}};r.readAsText(file)}
+function goPage(id){if(id==='operadores'&&!(autorizado&&operador?.papel==='master'))id='config';document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.querySelectorAll('.mobile-bottom-nav button').forEach(b=>b.classList.toggle('active',b.dataset.go===id));window.scrollTo({top:0,behavior:'smooth'});const titles={dashboard:['Dashboard','Visão geral do controle de embalagens'],pedido:['Novo pedido','Adicione itens ao pedido'],itens:['Itens do pedido','Consulta e edição dos itens'],gerenciar:['Gerenciar embalagens','Adicionar, editar e remover embalagens'],config:['Configurações','Backup, atualização e instalação'],operadores:['Operadores','Cadastro de usuários e acesso Master']};$('pageTitle').textContent=titles[id][0];$('pageSub').textContent=titles[id][1];if(id==='operadores')window.abrirPainelMaster?.();}
 async function atualizarDadosRemotos(){
     if(!onlinePronto()){atualizarStatusSync();return}
+    try{if(!await conferirOperadorAtual())return;}catch(e){mostrarLogin('Acesso não confirmado');return;}
     await processarFilaOffline();
     await carregarBaseRemota();
     await carregarPedidoRemoto();
@@ -537,9 +590,9 @@ async function atualizarDadosRemotos(){
       document.querySelectorAll('.tab-content').forEach(x=>x.classList.remove('active'));
       b.classList.add('active');$('tab-'+b.dataset.tab).classList.add('active');
     });
-    $('addItemBtn').onclick=adicionarItem;
+    $('addItemBtn').onclick=adicionarItem;$('cancelarPedidoEdit').onclick=limparEdicaoPedido;$('historicoExcel').onclick=historicoExcel;
     $('gerarPlanilhaBtn').onclick=gerarPlanilha;$('gerarPlanilhaBtn2').onclick=gerarPlanilha;
-    $('limparBtn').onclick=limparPedido;$('btnAdicionar').onclick=adicionarEmbalagem;
+    $('limparBtn').onclick=limparPedido;$('btnAdicionar').onclick=adicionarEmbalagem;$('tabelaEmbalagens').addEventListener('click',e=>{const a=e.target.closest('[data-emb-edit]'),b=e.target.closest('[data-emb-delete]');if(a)editarEmbalagem(a.dataset.embEdit);else if(b)removerEmbalagem(b.dataset.embDelete);});
     $('buscaItens').oninput=renderTabelaBody;$('buscaEmb').oninput=renderEmbalagens;
     $('btnBackup').onclick=exportBackup;
     $('btnImportar').onclick=()=>$('fileBackup').click();
@@ -557,8 +610,8 @@ async function atualizarDadosRemotos(){
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)atualizarDadosRemotos()});
     // Fallback de reconciliação para quedas silenciosas do Realtime e da conexão.
     setInterval(()=>{if(navigator.onLine)atualizarDadosRemotos()},45000);
-    await atualizarDadosRemotos();
-    iniciarRealtime();renderAll();
+    configurarAcesso(async()=>{await atualizarDadosRemotos();iniciarRealtime();renderAll();},async()=>{consultaConfirmada=false;servidorConferido={embalagens:false,pedidos:false};limparEdicaoPedido();atualizarStatusSync();},()=>true);
+    if(await iniciarAcesso()){await atualizarDadosRemotos();iniciarRealtime();}renderAll();
     setTimeout(()=>$('splash').classList.add('hide'),450);
   }
 let waitingServiceWorker=null;
@@ -671,5 +724,83 @@ window.addEventListener('DOMContentLoaded',init);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'}).then(reg=>{configurarAtualizacaoAutomatica(reg);reg.update().catch(()=>{});setInterval(()=>reg.update().catch(()=>{}),15*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})});}).catch(()=>{});
 let deferredPrompt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('installBanner').style.display='flex'});$('installBanner').onclick=async e=>{if(e.target.id==='installClose'){$('installBanner').style.display='none';return}if(!deferredPrompt)return;deferredPrompt.prompt();deferredPrompt=null;$('installBanner').style.display='none'};
 </script>
-</body>
+<script id="operadores-inline">(() => {
+ const $o=id=>document.getElementById(id);
+ let lista=[],ocupado=false,editando=null,modo='cadastro';
+ const isMaster=()=>autorizado&&operador?.papel==='master'&&true;
+ const cliente=()=>supabaseClient;
+ const avisa=(msg,erro=false)=>{$o('masterStatus').textContent=msg;$o('masterStatus').classList.toggle('erro',erro)};
+ const acao=(nome,func)=>{const b=document.createElement('button');b.type='button';b.textContent=nome;b.className=nome==='Excluir'?'master-danger':'master-secondary';b.disabled=ocupado;b.addEventListener('click',func);return b};
+ const select=id=>lista.find(x=>x.id===id);
+ function render(){
+   const cont=$o('masterLista');cont.replaceChildren();
+   if(!isMaster())return;
+   const q=$o('masterBusca').value.trim().toLowerCase();
+   for(const it of lista.filter(x=>(x.nome+' '+x.login).toLowerCase().includes(q))){
+     const row=document.createElement('article');row.className='master-row';
+     const h=document.createElement('div');h.className='master-row-top';const strong=document.createElement('strong');strong.textContent=it.nome;h.append(strong);
+     const pill=document.createElement('span');pill.className='master-pill';pill.textContent=it.papel==='master'?'MASTER':it.ativo?'ATIVO':'EXCLUÍDO';h.append(pill);row.append(h);
+     const login=document.createElement('div');login.className='master-login';login.textContent='Usuário: '+it.login;row.append(login);
+     if(it.papel==='master'){const m=document.createElement('small');m.textContent='Conta Master protegida';row.append(m);}
+     else{
+       const actions=document.createElement('div');actions.className='master-actions';
+       if(it.ativo){
+         actions.append(acao('Editar',()=>editar(it.id,'editar')),acao('Redefinir senha',()=>editar(it.id,'senha')),acao('Excluir',()=>{if(confirm('Excluir o acesso de '+it.nome+'? O histórico será preservado.'))executar({acao:'excluir',id:it.id});}));
+       }else actions.append(acao('Reativar',()=>{if(confirm('Reativar '+it.nome+'? Será necessário entrar novamente.'))executar({acao:'reativar',id:it.id});}));
+       row.append(actions);
+     }
+     cont.append(row);
+   }
+   if(!cont.children.length){const p=document.createElement('p');p.textContent='Nenhum operador nesta seleção.';cont.append(p)}
+ }
+ async function listar(){
+   if(!isMaster()||!await conferirOperadorAtual())return;
+   const {data,error}=await cliente().rpc('emb_integracao_operadores');
+   if(error||!Array.isArray(data)){avisa('Não foi possível consultar os operadores.',true);return;}
+   lista=data;render();
+ }
+ function limpar(){
+   editando=null;modo='cadastro';$o('masterForm').reset();window.embMaskPassword?.('masterSenha');$o('masterTitulo').textContent='Cadastrar operador';$o('masterNome').readOnly=false;$o('masterLogin').readOnly=false;$o('masterSenhaWrap').hidden=false;$o('masterSenha').required=true;$o('masterSalvar').textContent='Cadastrar';$o('masterCancelar').hidden=true;
+ }
+ function editar(id,m){
+   if(!isMaster()||ocupado)return;const it=select(id);if(!it||it.papel==='master')return;
+   editando=id;modo=m;$o('masterNome').value=it.nome;$o('masterLogin').value=it.login;$o('masterSenha').value='';window.embMaskPassword?.('masterSenha');
+   $o('masterLogin').readOnly=true;$o('masterNome').readOnly=m==='senha';$o('masterSenhaWrap').hidden=m==='editar';$o('masterSenha').required=m==='senha';
+   $o('masterTitulo').textContent=m==='senha'?'Redefinir senha':'Editar operador';$o('masterSalvar').textContent='Salvar';$o('masterCancelar').hidden=false;
+   $o('masterForm').scrollIntoView({behavior:'smooth',block:'start'});if(m==='senha')$o('masterSenha').focus();else $o('masterNome').focus();
+ }
+ async function executar(payload){
+   if(!isMaster()||ocupado){avisa('Acesso exclusivo Master.',true);return false;}
+   if(!await conferirOperadorAtual())return false;
+   ocupado=true;$o('masterSalvar').disabled=true;render();
+   try{
+     const {data,error}=await cliente().functions.invoke('operadores-embalagens',{body:payload});
+     if(error||!data?.ok){let msg=data?.error||'Operação não confirmada. Confira a lista antes de repetir.';try{if(error?.context?.json){const b=await error.context.json();if(typeof b.error==='string')msg=b.error;}}catch{}throw Error(msg);}
+     limpar();avisa(payload.acao==='excluir'?'Acesso excluído. Histórico preservado.':payload.acao==='redefinir'?'Senha redefinida. O operador deverá entrar novamente.':'Operação confirmada.');
+     await listar();return true;
+   }catch(e){avisa(e.message||'Operação não confirmada.',true);await listar();return false;}
+   finally{ocupado=false;$o('masterSalvar').disabled=false;$o('masterSenha').value='';render();}
+ }
+ function atualizar(){
+   const vis=isMaster();document.querySelectorAll('[data-master-only]').forEach(x=>x.hidden=!vis);
+   document.documentElement.classList.toggle('master-visible',vis);
+   if(!vis){lista=[];render();limpar();if(document.getElementById('operadores').classList.contains('active')) goPage('config');}
+   else if(document.getElementById('operadores').classList.contains('active'))listar();
+ }
+ window.atualizarNavMaster=atualizar;
+ window.abrirPainelMaster=()=>{if(isMaster()){limpar();listar()}};$o('embMasterAtalho').onclick=()=>goPage('operadores');
+ $o('masterBusca').oninput=render;$o('masterAtualizar').onclick=listar;$o('masterCancelar').onclick=limpar;
+ $o('masterForm').onsubmit=async e=>{e.preventDefault();const nome=$o('masterNome').value.trim(),login=$o('masterLogin').value.trim().toLowerCase(),senha=$o('masterSenha').value;
+  $o('masterSenha').value='';if(!isMaster()){avisa('Acesso exclusivo Master.',true);return;}
+  if(modo==='cadastro')await executar({acao:'cadastrar',nome,login,senha});
+  else if(modo==='editar')await executar({acao:'alterar',id:editando,nome});
+  else if(modo==='senha'){if(confirm('Redefinir a senha e encerrar as sessões anteriores deste operador?'))await executar({acao:'redefinir',id:editando,senha});}
+ };
+ atualizar();
+})();
+</script><script id="password-eye-js">(()=>{const btns=document.querySelectorAll('[data-reveal-password]');
+function mask(id){const input=document.getElementById(id);const b=document.querySelector('[data-reveal-password="'+id+'"]');if(input)input.type='password';if(b){b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Mostrar senha');b.title='Mostrar senha';b.textContent='👁';}}
+window.embMaskPassword=mask;
+for(const b of btns)b.addEventListener('click',()=>{const id=b.dataset.revealPassword,input=document.getElementById(id);if(!input)return;const show=input.type==='password';input.type=show?'text':'password';b.setAttribute('aria-pressed',String(show));b.setAttribute('aria-label',show?'Ocultar senha':'Mostrar senha');b.title=show?'Ocultar senha':'Mostrar senha';b.textContent=show?'🙈':'👁';});
+document.addEventListener('submit',e=>{for(const b of e.target.querySelectorAll('[data-reveal-password]'))mask(b.dataset.revealPassword)},true);document.addEventListener('visibilitychange',()=>{if(document.hidden)for(const b of btns)mask(b.dataset.revealPassword)});})();</script></body>
 </html>
