@@ -1,4 +1,4 @@
-const CACHE_NAME = "embalagens-profissional-2026.10.25.15";
+const CACHE_NAME = "embalagens-profissional-2026.10.25.16";
 const URLS_TO_CACHE = [
   "./",
   "./index.html",
